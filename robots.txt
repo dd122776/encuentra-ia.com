@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://encuentra-ia.com/sitemap.xml
