@@ -1,5 +1,5 @@
 
-const herramientas = [
+let herramientas = [
 
 {
     id: 1,
@@ -2381,3 +2381,214 @@ const herramientas = [
     nota: 8.8
 }
 ];
+
+herramientas.push(
+{nombre:"Notion AI",empresa:"Notion",descripcion:"Asistente para escribir, resumir y organizar trabajo dentro de Notion.",categorias:["productividad","texto"],precio:"Gratis / Premium",web:"https://www.notion.so/product/ai",nota:9.1},
+{nombre:"Grammarly",empresa:"Grammarly",descripcion:"Revisa textos y propone mejoras de gramática, claridad y tono.",categorias:["texto","productividad"],precio:"Gratis / Premium",web:"https://www.grammarly.com",nota:9.1},
+{nombre:"QuillBot",empresa:"QuillBot",descripcion:"Parafrasea, resume y revisa textos para hacerlos más claros.",categorias:["texto","educacion"],precio:"Gratis / Premium",web:"https://quillbot.com",nota:8.9},
+{nombre:"Writesonic",empresa:"Writesonic",descripcion:"Ayuda a crear artículos, anuncios y textos para marketing.",categorias:["texto","marketing"],precio:"Gratis / Premium",web:"https://writesonic.com",nota:8.9},
+{nombre:"Copy.ai",empresa:"Copy.ai",descripcion:"Genera borradores para ventas, redes sociales y contenido comercial.",categorias:["texto","marketing"],precio:"Gratis / Premium",web:"https://www.copy.ai",nota:8.8},
+{nombre:"Rytr",empresa:"Rytr",descripcion:"Asistente sencillo para redactar textos cortos y borradores.",categorias:["texto"],precio:"Gratis / Premium",web:"https://rytr.me",nota:8.6},
+{nombre:"Sudowrite",empresa:"Sudowrite",descripcion:"Herramienta de escritura creativa para historias y ficción.",categorias:["texto"],precio:"Pago",web:"https://www.sudowrite.com",nota:8.6},
+{nombre:"Wordtune",empresa:"AI21 Labs",descripcion:"Reescribe frases y ayuda a ajustar el tono de un texto.",categorias:["texto"],precio:"Gratis / Premium",web:"https://www.wordtune.com",nota:8.7},
+{nombre:"DeepL",empresa:"DeepL",descripcion:"Traduce textos y documentos entre distintos idiomas.",categorias:["texto","productividad"],precio:"Gratis / Premium",web:"https://www.deepl.com",nota:9.3},
+{nombre:"Reverso",empresa:"Reverso",descripcion:"Traduce y corrige textos con ejemplos de uso.",categorias:["texto","educacion"],precio:"Gratis / Premium",web:"https://www.reverso.net",nota:8.4},
+{nombre:"Gamma",empresa:"Gamma",descripcion:"Crea presentaciones, documentos y páginas a partir de una idea.",categorias:["productividad","diseno"],precio:"Gratis / Premium",web:"https://gamma.app",nota:9.0},
+{nombre:"Tome",empresa:"Tome",descripcion:"Genera presentaciones visuales a partir de un texto.",categorias:["productividad","diseno"],precio:"Gratis / Premium",web:"https://tome.app",nota:8.5},
+{nombre:"Beautiful.ai",empresa:"Beautiful.ai",descripcion:"Ayuda a diseñar presentaciones con plantillas inteligentes.",categorias:["productividad","diseno"],precio:"Pago",web:"https://www.beautiful.ai",nota:8.7},
+{nombre:"SlidesAI",empresa:"SlidesAI",descripcion:"Convierte texto en diapositivas para Google Slides.",categorias:["productividad","educacion"],precio:"Gratis / Premium",web:"https://www.slidesai.io",nota:8.5},
+{nombre:"Otio",empresa:"Otio",descripcion:"Organiza fuentes y ayuda a investigar y redactar.",categorias:["investigacion","texto"],precio:"Gratis / Premium",web:"https://otio.ai",nota:8.5},
+{nombre:"Scite",empresa:"Scite",descripcion:"Busca artículos científicos y muestra cómo han sido citados.",categorias:["investigacion","educacion"],precio:"Pago",web:"https://scite.ai",nota:8.8},
+{nombre:"Litmaps",empresa:"Litmaps",descripcion:"Ayuda a descubrir conexiones entre artículos científicos.",categorias:["investigacion","educacion"],precio:"Gratis / Premium",web:"https://www.litmaps.com",nota:8.4},
+{nombre:"Iris.ai",empresa:"Iris.ai",descripcion:"Herramienta para explorar y organizar investigación científica.",categorias:["investigacion"],precio:"Premium",web:"https://iris.ai",nota:8.2},
+{nombre:"Noisli AI",empresa:"Noisli",descripcion:"Crea ambientes de sonido para concentración y trabajo.",categorias:["productividad","audio"],precio:"Premium",web:"https://www.noisli.com",nota:8.1},
+{nombre:"Khanmigo",empresa:"Khan Academy",descripcion:"Tutor de IA para aprender con preguntas y explicaciones.",categorias:["educacion"],precio:"Premium",web:"https://www.khanacademy.org/khan-labs",nota:8.9},
+{nombre:"Duolingo Max",empresa:"Duolingo",descripcion:"Funciones de IA para practicar idiomas y explicar errores.",categorias:["educacion","texto"],precio:"Premium",web:"https://www.duolingo.com",nota:8.7},
+{nombre:"Photomath",empresa:"Google",descripcion:"Explica ejercicios de matemáticas paso a paso.",categorias:["educacion"],precio:"Gratis / Premium",web:"https://photomath.com",nota:8.8},
+{nombre:"Wolfram Alpha",empresa:"Wolfram Research",descripcion:"Resuelve consultas matemáticas, científicas y de datos.",categorias:["educacion","investigacion"],precio:"Gratis / Premium",web:"https://www.wolframalpha.com",nota:9.0},
+{nombre:"Miro AI",empresa:"Miro",descripcion:"Asistente para generar ideas y resumir tableros colaborativos.",categorias:["productividad"],precio:"Gratis / Premium",web:"https://miro.com/ai",nota:8.7},
+{nombre:"FigJam AI",empresa:"Figma",descripcion:"Ayuda a resumir notas y generar ideas en pizarras.",categorias:["productividad","diseno"],precio:"Gratis / Premium",web:"https://www.figma.com/figjam",nota:8.6},
+{nombre:"Zapier AI",empresa:"Zapier",descripcion:"Crea automatizaciones conectando aplicaciones con lenguaje natural.",categorias:["productividad"],precio:"Gratis / Premium",web:"https://zapier.com/ai",nota:8.9},
+{nombre:"Make",empresa:"Make",descripcion:"Automatiza flujos entre aplicaciones y servicios online.",categorias:["productividad"],precio:"Gratis / Premium",web:"https://www.make.com",nota:8.8},
+{nombre:"n8n",empresa:"n8n",descripcion:"Plataforma para construir automatizaciones y flujos con IA.",categorias:["productividad","programacion"],precio:"Gratis / Premium",web:"https://n8n.io",nota:8.8},
+{nombre:"Lindy",empresa:"Lindy",descripcion:"Crea asistentes para automatizar tareas de oficina.",categorias:["productividad"],precio:"Gratis / Premium",web:"https://www.lindy.ai",nota:8.4},
+{nombre:"Bardeen",empresa:"Bardeen",descripcion:"Automatiza tareas repetitivas entre herramientas web.",categorias:["productividad"],precio:"Gratis / Premium",web:"https://www.bardeen.ai",nota:8.5},
+{nombre:"Webflow AI",empresa:"Webflow",descripcion:"Ayuda a crear contenido y estructuras para sitios web.",categorias:["diseno","programacion"],precio:"Premium",web:"https://webflow.com/ai",nota:8.6},
+{nombre:"Framer AI",empresa:"Framer",descripcion:"Genera una primera web a partir de una descripción.",categorias:["diseno","programacion"],precio:"Gratis / Premium",web:"https://www.framer.com/ai",nota:8.9},
+{nombre:"Durable",empresa:"Durable",descripcion:"Crea una web básica para pequeños negocios con IA.",categorias:["diseno","marketing"],precio:"Gratis / Premium",web:"https://durable.co",nota:8.5},
+{nombre:"Uizard",empresa:"Uizard",descripcion:"Convierte ideas y bocetos en pantallas de aplicaciones.",categorias:["diseno"],precio:"Gratis / Premium",web:"https://uizard.io",nota:8.6},
+{nombre:"Galileo AI",empresa:"Galileo AI",descripcion:"Genera interfaces de aplicación a partir de instrucciones.",categorias:["diseno"],precio:"Premium",web:"https://www.usegalileo.ai",nota:8.4},
+{nombre:"Luma AI",empresa:"Luma AI",descripcion:"Crea recursos visuales y modelos 3D con inteligencia artificial.",categorias:["imagenes","video"],precio:"Gratis / Premium",web:"https://lumalabs.ai",nota:8.8},
+{nombre:"Kaiber",empresa:"Kaiber",descripcion:"Convierte imágenes e ideas en vídeos con estilos creativos.",categorias:["video","imagenes"],precio:"Gratis / Premium",web:"https://www.kaiber.ai",nota:8.5},
+{nombre:"Sora",empresa:"OpenAI",descripcion:"Modelo de generación de vídeo a partir de texto e imágenes.",categorias:["video"],precio:"Premium",web:"https://openai.com/sora",nota:9.3},
+{nombre:"Veo",empresa:"Google",descripcion:"Modelo de Google para generar clips de vídeo con IA.",categorias:["video"],precio:"Premium",web:"https://deepmind.google/models/veo",nota:9.0},
+{nombre:"Veed",empresa:"Veed",descripcion:"Editor online para vídeo, subtítulos y contenido social.",categorias:["video"],precio:"Gratis / Premium",web:"https://www.veed.io",nota:8.5},
+{nombre:"Riverside",empresa:"Riverside",descripcion:"Graba y edita podcasts y entrevistas con ayuda de IA.",categorias:["audio","video"],precio:"Gratis / Premium",web:"https://riverside.fm",nota:8.7},
+{nombre:"Podcastle",empresa:"Podcastle",descripcion:"Crea y edita podcasts con herramientas de IA.",categorias:["audio"],precio:"Gratis / Premium",web:"https://podcastle.ai",nota:8.5},
+{nombre:"Scribe",empresa:"Scribe",descripcion:"Convierte procesos en guías paso a paso automáticamente.",categorias:["productividad"],precio:"Gratis / Premium",web:"https://scribehow.com",nota:8.5},
+{nombre:"Pictory",empresa:"Pictory",descripcion:"Convierte textos largos en vídeos cortos y resumidos.",categorias:["video","marketing"],precio:"Premium",web:"https://pictory.ai",nota:8.4},
+{nombre:"InVideo",empresa:"InVideo",descripcion:"Crea vídeos de marketing a partir de una idea o guion.",categorias:["video","marketing"],precio:"Gratis / Premium",web:"https://invideo.io",nota:8.5},
+{nombre:"Meta AI",empresa:"Meta",descripcion:"Asistente de IA integrado en productos de Meta.",categorias:["texto","productividad"],precio:"Gratis",web:"https://www.meta.ai",nota:8.7},
+{nombre:"Microsoft Copilot",empresa:"Microsoft",descripcion:"Asistente de IA para buscar, escribir y trabajar con Microsoft.",categorias:["texto","productividad"],precio:"Gratis / Premium",web:"https://copilot.microsoft.com",nota:8.9},
+{nombre:"Mistral Le Chat",empresa:"Mistral AI",descripcion:"Asistente conversacional de Mistral para tareas de texto.",categorias:["texto"],precio:"Gratis / Premium",web:"https://chat.mistral.ai",nota:8.6},
+{nombre:"Qwen Chat",empresa:"Alibaba",descripcion:"Asistente de IA para conversar, escribir y programar.",categorias:["texto","programacion"],precio:"Gratis",web:"https://chat.qwen.ai",nota:8.5},
+{nombre:"Grok",empresa:"xAI",descripcion:"Asistente conversacional de xAI para preguntas y análisis.",categorias:["texto"],precio:"Gratis / Premium",web:"https://grok.com",nota:8.6}
+);
+
+herramientas.push(...[
+    ["AIPRM","AIPRM","texto","https://www.aiprm.com"], ["Monica","Monica","productividad","https://monica.im"], ["Sider","Sider","productividad","https://sider.ai"], ["Merlin","Merlin","productividad","https://www.getmerlin.in"],
+    ["HARPA AI","HARPA","productividad","https://harpa.ai"], ["HyperWrite","HyperWrite","texto","https://hyperwriteai.com"], ["TextCortex","TextCortex","texto","https://textcortex.com"], ["Writer","Writer","texto","https://writer.com"],
+    ["ProWritingAid","ProWritingAid","texto","https://prowritingaid.com"], ["LanguageTool","LanguageTool","texto","https://languagetool.org"], ["INK","INK","marketing","https://inkforall.com"], ["Koala","Koala","marketing","https://koala.sh"],
+    ["SEOWriting","SEOWriting","marketing","https://seowriting.ai"], ["HIX.AI","HIX.AI","texto","https://hix.ai"], ["Kagi","Kagi","investigacion","https://kagi.com"], ["Andi","Andi Search","investigacion","https://andisearch.com"],
+    ["Genspark","Genspark","investigacion","https://www.genspark.ai"], ["Exa","Exa","investigacion","https://exa.ai"], ["Tavily","Tavily","investigacion","https://tavily.com"], ["Wix AI","Wix","diseno","https://www.wix.com"],
+    ["Elementor AI","Elementor","diseno","https://elementor.com"], ["GitLab Duo","GitLab","programacion","https://about.gitlab.com/gitlab-duo"], ["JetBrains AI Assistant","JetBrains","programacion","https://www.jetbrains.com/ai"], ["Cline","Cline","programacion","https://cline.bot"],
+    ["Roo Code","Roo Code","programacion","https://roocode.com"], ["v0","Vercel","programacion","https://v0.dev"], ["Devin","Cognition","programacion","https://devin.ai"], ["Auphonic","Auphonic","audio","https://auphonic.com"],
+    ["LOVO","LOVO","audio","https://lovo.ai"], ["Deepgram","Deepgram","audio","https://deepgram.com"], ["Speechmatics","Speechmatics","audio","https://www.speechmatics.com"], ["Happy Scribe","Happy Scribe","audio","https://www.happyscribe.com"],
+    ["Granola","Granola","productividad","https://www.granola.ai"], ["tl;dv","tl;dv","productividad","https://tldv.io"], ["MeetGeek","MeetGeek","productividad","https://meetgeek.ai"], ["Fellow","Fellow","productividad","https://fellow.app"],
+    ["Superhuman","Superhuman","productividad","https://superhuman.com"], ["Shortwave","Shortwave","productividad","https://www.shortwave.com"], ["Sana AI","Sana","productividad","https://sana.ai"], ["MagicSchool","MagicSchool","educacion","https://www.magicschool.ai"]
+].map(([nombre, empresa, categoria, web]) => ({
+    nombre, empresa, categorias:[categoria], web, precio:"Gratis / Premium", nota:8.5,
+    descripcion:`${nombre} es una herramienta de inteligencia artificial para ${categoria}. Ayuda a realizar tareas de forma más rápida con funciones guiadas y automatizadas.`
+})));
+
+herramientas.push(...[
+    ["Adobe Express","Adobe","diseno","https://www.adobe.com/express"], ["Topaz Photo AI","Topaz Labs","imagenes","https://www.topazlabs.com/topaz-photo-ai"], ["Magnific","Magnific AI","imagenes","https://magnific.ai"], ["Remove.bg","Kaleido","imagenes","https://www.remove.bg"],
+    ["PhotoRoom","PhotoRoom","imagenes","https://www.photoroom.com"], ["Remini","Bending Spoons","imagenes","https://remini.ai"], ["Let's Enhance","Let's Enhance","imagenes","https://letsenhance.io"], ["Meshy","Meshy","diseno","https://www.meshy.ai"],
+    ["Tripo AI","Tripo","diseno","https://www.tripo3d.ai"], ["Spline AI","Spline","diseno","https://spline.design"], ["Higgsfield","Higgsfield AI","video","https://higgsfield.ai"], ["Captions","Captions","video","https://www.captions.ai"],
+    ["Filmora AI","Wondershare","video","https://filmora.wondershare.com"], ["Wisecut","Wisecut","video","https://www.wisecut.video"], ["Munch","Munch","video","https://www.getmunch.com"], ["Vidyo.ai","Vidyo.ai","video","https://vidyo.ai"],
+    ["Mureka","Mureka","audio","https://www.mureka.ai"], ["Soundful","Soundful","audio","https://soundful.com"], ["Loudly","Loudly","audio","https://www.loudly.com"], ["Musicfy","Musicfy","audio","https://musicfy.lol"],
+    ["AudioShake","AudioShake","audio","https://www.audioshake.ai"], ["NaturalReader","NaturalReader","audio","https://www.naturalreaders.com"], ["TTSMaker","TTSMaker","audio","https://ttsmaker.com"], ["Zed AI","Zed Industries","programacion","https://zed.dev"],
+    ["Augment Code","Augment","programacion","https://www.augmentcode.com"], ["Supermaven","Supermaven","programacion","https://supermaven.com"], ["PearAI","PearAI","programacion","https://trypear.ai"], ["Trae","ByteDance","programacion","https://www.trae.ai"],
+    ["Kiro","Amazon Web Services","programacion","https://kiro.dev"], ["Firebase Studio","Google","programacion","https://firebase.studio"], ["Sunsama","Sunsama","productividad","https://www.sunsama.com"], ["Akiflow","Akiflow","productividad","https://akiflow.com"],
+    ["Routine","Routine","productividad","https://routine.co"], ["BeforeSunset AI","BeforeSunset AI","productividad","https://www.beforesunset.ai"], ["Todoist Assist","Doist","productividad","https://todoist.com"], ["Asana AI","Asana","productividad","https://asana.com"],
+    ["Slack AI","Slack","productividad","https://slack.com"], ["Zoom AI Companion","Zoom","productividad","https://www.zoom.com"], ["Google Workspace with Gemini","Google","productividad","https://workspace.google.com/gemini"], ["Microsoft 365 Copilot","Microsoft","productividad","https://www.microsoft.com/microsoft-365/copilot"],
+    ["HubSpot AI","HubSpot","marketing","https://www.hubspot.com"], ["Salesforce Einstein","Salesforce","marketing","https://www.salesforce.com/einstein"], ["Gong","Gong","marketing","https://www.gong.io"], ["Lavender","Lavender","marketing","https://www.lavender.ai"],
+    ["Clay","Clay","marketing","https://www.clay.com"], ["Apollo AI","Apollo","marketing","https://www.apollo.io"], ["MagicSlides","MagicSlides","educacion","https://www.magicslides.app"], ["Brisk Teaching","Brisk","educacion","https://www.briskteaching.com"],
+    ["QuestionWell","QuestionWell","educacion","https://www.questionwell.org"], ["GPTZero","GPTZero","educacion","https://gptzero.me"]
+].map(([nombre, empresa, categoria, web]) => ({
+    nombre, empresa, categorias:[categoria], web, precio:"Gratis / Premium", nota:8.4,
+    descripcion:`${nombre} es una herramienta de inteligencia artificial para ${categoria}. Permite ahorrar tiempo con funciones asistidas, crear resultados más rápido y adaptar el trabajo a una necesidad concreta.`
+})));
+
+// Descripciones revisadas (diciembre de 2026) para las herramientas que tenían texto genérico.
+const DESCRIPCIONES_REVISADAS = {
+    "AIPRM": "Extensión con miles de plantillas de prompts para ChatGPT, organizadas por tarea: SEO, marketing, ventas y más.",
+    "Monica": "Extensión de navegador con un asistente de IA en barra lateral que usa varios modelos para resumir, traducir y escribir.",
+    "Sider": "Barra lateral de IA para el navegador: chatea con varios modelos y resume páginas, PDF y vídeos.",
+    "Merlin": "Extensión de navegador que lleva un asistente de IA a cualquier web para resumir, escribir y responder.",
+    "HARPA AI": "Extensión de Chrome que combina chat de IA y automatización web: resume, extrae datos y vigila precios.",
+    "HyperWrite": "Asistente de escritura con IA que autocompleta, reescribe y redacta textos desde el navegador.",
+    "TextCortex": "Asistente de escritura y conocimiento con IA para equipos, con extensión para usarlo en cualquier web.",
+    "Writer": "Plataforma de IA generativa para empresas: agentes y apps conectadas a los datos y la marca de la compañía.",
+    "ProWritingAid": "Corrector de estilo y gramática en inglés con informes detallados, muy usado por escritores.",
+    "LanguageTool": "Corrector ortográfico, gramatical y de estilo en español y más de 30 idiomas, con extensión para navegador.",
+    "INK": "Herramienta de redacción con IA orientada a SEO que ayuda a optimizar textos para buscadores.",
+    "Koala": "Redactor de artículos de blog con IA orientado a SEO, con datos de búsqueda en tiempo real.",
+    "SEOWriting": "Generador de artículos SEO con IA que crea y publica entradas en WordPress de forma masiva.",
+    "HIX.AI": "Plataforma de escritura con IA con chat y más de un centenar de plantillas para artículos, correos y anuncios.",
+    "Kagi": "Buscador de pago sin anuncios ni rastreo, con resultados personalizables y asistente de IA.",
+    "Andi": "Buscador conversacional con IA que responde con resúmenes y enlaces, sin anuncios.",
+    "Genspark": "Buscador y agente de IA que crea páginas de respuesta, presentaciones y tareas completas a partir de una pregunta.",
+    "Exa": "Buscador con API diseñado para agentes de IA: encuentra páginas por significado y devuelve su contenido.",
+    "Tavily": "API de búsqueda web pensada para agentes y aplicaciones de IA que necesitan información actualizada.",
+    "Wix AI": "Funciones de IA de Wix para crear una web completa, textos e imágenes a partir de una descripción.",
+    "Elementor AI": "Asistente de IA dentro de Elementor para WordPress: genera textos, imágenes, código y secciones.",
+    "GitLab Duo": "Asistente de IA de GitLab para escribir, revisar y explicar código y resolver vulnerabilidades.",
+    "JetBrains AI Assistant": "IA integrada en IntelliJ, PyCharm y demás IDE de JetBrains para completar, explicar y refactorizar código.",
+    "Cline": "Agente de programación de código abierto para VS Code que edita archivos y ejecuta comandos con tu permiso.",
+    "Roo Code": "Agente de programación de código abierto para VS Code con modos especializados y personalizables.",
+    "v0": "Generador de interfaces y aplicaciones web de Vercel: describe lo que quieres y crea el código en React.",
+    "Devin": "Ingeniero de software autónomo de Cognition que planifica, programa y abre pull requests por sí mismo.",
+    "Auphonic": "Mejora automáticamente el sonido de pódcast y vídeos: iguala volúmenes, quita ruido y ajusta la sonoridad.",
+    "LOVO": "Plataforma de voces con IA (Genny) para locuciones con cientos de voces, clonación y editor de vídeo.",
+    "Deepgram": "API de voz con IA para desarrolladores: transcripción en tiempo real, texto a voz y agentes de voz.",
+    "Speechmatics": "API de reconocimiento de voz de alta precisión en más de 50 idiomas, para empresas y desarrolladores.",
+    "Happy Scribe": "Transcripción y subtítulos en más de 100 idiomas, automáticos o revisados por profesionales.",
+    "Granola": "Bloc de notas con IA para reuniones que no envía bots: completa y ordena tus notas al terminar.",
+    "tl;dv": "Graba, transcribe y resume reuniones de Zoom, Meet y Teams, con integración con CRM.",
+    "MeetGeek": "Asistente de reuniones que graba, transcribe y genera resúmenes y tareas automáticamente.",
+    "Fellow": "Gestor de reuniones con IA: agendas colaborativas, notas automáticas y seguimiento de tareas.",
+    "Superhuman": "Cliente de correo premium y muy rápido con IA que redacta respuestas y prioriza la bandeja.",
+    "Shortwave": "Cliente de Gmail con IA que resume hilos, redacta respuestas y busca en tu correo con lenguaje natural.",
+    "Sana AI": "Asistente de IA para empresas que busca en el conocimiento interno y automatiza tareas de oficina.",
+    "MagicSchool": "Plataforma de IA para docentes con decenas de herramientas: rúbricas, exámenes, programaciones y más.",
+    "Adobe Express": "Editor de diseño online de Adobe con plantillas e IA Firefly para crear posts, vídeos y carteles.",
+    "Topaz Photo AI": "Software que mejora fotos con IA: reduce ruido, enfoca y aumenta la resolución.",
+    "Magnific": "Amplía y mejora imágenes con IA añadiendo detalle realista al aumentar la resolución.",
+    "Remove.bg": "Elimina el fondo de cualquier foto automáticamente en segundos.",
+    "PhotoRoom": "App para crear fotos de producto profesionales: quita fondos y genera escenarios con IA.",
+    "Remini": "App que restaura fotos antiguas, borrosas o pixeladas y mejora retratos con IA.",
+    "Let's Enhance": "Aumenta la resolución y mejora la calidad de imágenes para imprimir o publicar.",
+    "Meshy": "Genera modelos 3D con texturas a partir de texto o imágenes, para juegos e impresión 3D.",
+    "Tripo AI": "Crea modelos 3D a partir de una imagen o una descripción en segundos.",
+    "Spline AI": "Herramienta de diseño 3D en el navegador con IA para crear escenas y objetos interactivos.",
+    "Higgsfield": "Plataforma de vídeo con IA centrada en movimientos de cámara cinematográficos y efectos.",
+    "Captions": "App de vídeo con IA para subtítulos automáticos, edición y avatares, pensada para redes.",
+    "Filmora AI": "Editor de vídeo de Wondershare con funciones de IA: subtítulos, recortes inteligentes y efectos.",
+    "Wisecut": "Edita vídeos automáticamente: quita silencios, añade subtítulos y música de fondo.",
+    "Munch": "Extrae los mejores clips de vídeos largos y los adapta a TikTok, Reels y Shorts.",
+    "Vidyo.ai": "Convierte vídeos largos en clips cortos para redes con subtítulos y reencuadre automático (ahora quso.ai).",
+    "Mureka": "Generador de canciones con IA que crea música con voz y letra a partir de una idea.",
+    "Soundful": "Genera música instrumental libre de derechos con IA para vídeos, streams y pódcast.",
+    "Loudly": "Generador de música con IA y biblioteca de pistas libres de derechos para creadores.",
+    "Musicfy": "Transforma voces con IA y crea versiones de canciones con otras voces.",
+    "AudioShake": "Separa canciones en pistas (voz, batería, bajo…) con IA, usado por sellos y estudios.",
+    "NaturalReader": "Lee en voz alta textos, PDF y páginas web con voces naturales.",
+    "TTSMaker": "Conversor de texto a voz gratuito online con muchas voces e idiomas.",
+    "Zed AI": "Editor de código muy rápido con IA integrada y edición colaborativa en tiempo real.",
+    "Augment Code": "Asistente y agente de programación que entiende bases de código grandes de empresa.",
+    "Supermaven": "Autocompletado de código muy rápido; cerró en 2025 y se integró en Cursor.",
+    "PearAI": "Editor de código de código abierto con IA integrada, basado en VS Code.",
+    "Trae": "Editor de código con IA de ByteDance, con agente que construye proyectos a partir de instrucciones.",
+    "Kiro": "Entorno de desarrollo con IA de AWS que trabaja a partir de especificaciones y sustituye a Amazon Q Developer.",
+    "Firebase Studio": "Entorno de Google en el navegador para crear y desplegar apps completas con ayuda de Gemini.",
+    "Sunsama": "Planificador diario que une tareas y calendario para organizar tu jornada con calma.",
+    "Akiflow": "Bandeja única de tareas de todas tus apps con planificación en el calendario y asistente de IA.",
+    "Routine": "App de productividad que combina tareas, notas y calendario en un mismo espacio.",
+    "BeforeSunset AI": "Planificador diario con IA que organiza tus tareas en bloques de tiempo.",
+    "Todoist Assist": "Funciones de IA de Todoist para dividir tareas, sugerir pasos y organizar proyectos.",
+    "Asana AI": "IA de Asana para resumir proyectos, crear tareas y automatizar flujos de trabajo en equipo.",
+    "Slack AI": "IA de Slack que resume canales e hilos y responde preguntas con la información de tu espacio.",
+    "Zoom AI Companion": "Asistente de IA incluido en Zoom: resúmenes de reuniones, notas y redacción de mensajes.",
+    "Google Workspace with Gemini": "Gemini dentro de Gmail, Docs, Hojas de cálculo y Meet para empresas.",
+    "Microsoft 365 Copilot": "Copilot para empresas en Word, Excel, PowerPoint, Outlook y Teams con datos de la organización.",
+    "HubSpot AI": "Funciones de IA del CRM HubSpot para contenido, correos, atención al cliente y ventas.",
+    "Salesforce Einstein": "IA de Salesforce para predicciones, agentes y automatización en ventas y servicio.",
+    "Gong": "Analiza llamadas de ventas con IA para detectar oportunidades, riesgos y mejores prácticas.",
+    "Lavender": "Asistente de IA que te ayuda a escribir correos de venta que consiguen más respuestas.",
+    "Clay": "Plataforma para enriquecer datos de empresas y contactos y automatizar la prospección con IA.",
+    "Apollo AI": "Base de datos de contactos B2B con IA para encontrar clientes y automatizar secuencias de correo.",
+    "MagicSlides": "Crea presentaciones de Google Slides o PowerPoint a partir de un tema, texto o PDF.",
+    "Brisk Teaching": "Extensión de Chrome para docentes que crea materiales y da feedback a trabajos con IA.",
+    "QuestionWell": "Genera preguntas y cuestionarios a partir de un texto para usar en clase.",
+    "GPTZero": "Detector de textos generados por IA usado en educación, con informes por frases."
+};
+herramientas.forEach(h => { if(h && DESCRIPCIONES_REVISADAS[h.nombre]) h.descripcion = DESCRIPCIONES_REVISADAS[h.nombre]; });
+
+// Herramientas añadidas en diciembre de 2026
+herramientas.push(
+{"nombre":"Claude Code","empresa":"Anthropic","descripcion":"Agente de programación de Anthropic que trabaja en tu terminal o editor y hace cambios en todo el proyecto.","categorias":["programacion"],"etiquetas":["codigo","programar","agente","terminal"],"precio":"Incluido en Claude Pro / Max","web":"https://www.claude.com/product/claude-code","nota":9.4},
+{"nombre":"OpenAI Codex","empresa":"OpenAI","descripcion":"Agente de programación de OpenAI que resuelve tareas de código en la nube, en la terminal o en tu editor.","categorias":["programacion"],"etiquetas":["codigo","programar","agente","terminal"],"precio":"Incluido en ChatGPT de pago","web":"https://openai.com/codex/","nota":9.2},
+{"nombre":"Gemini CLI","empresa":"Google","descripcion":"Agente de código abierto de Google que lleva Gemini a la terminal, con uso gratuito generoso.","categorias":["programacion"],"etiquetas":["codigo","programar","agente","terminal","gratis"],"precio":"Gratis","web":"https://github.com/google-gemini/gemini-cli","nota":8.8},
+{"nombre":"Manus","empresa":"Manus","descripcion":"Agente de IA que completa tareas enteras por sí solo: investiga, crea documentos, webs y análisis.","categorias":["productividad","investigacion"],"etiquetas":["agente","investigacion","automatizar","informes"],"precio":"Gratis / Premium","web":"https://manus.im","nota":8.7},
+{"nombre":"Kimi","empresa":"Moonshot AI","descripcion":"Asistente de IA de Moonshot AI, potente en razonamiento, programación y documentos largos.","categorias":["texto","programacion"],"etiquetas":["chat","ia","escribir","programar","pdf"],"precio":"Gratis / Premium","web":"https://www.kimi.com","nota":8.6},
+{"nombre":"ChatGPT Atlas","empresa":"OpenAI","descripcion":"Navegador web de OpenAI con ChatGPT integrado y modo agente para hacer tareas en webs.","categorias":["productividad"],"etiquetas":["navegador","agente","resumir","buscar"],"precio":"Gratis","web":"https://chatgpt.com/atlas","nota":8.7},
+{"nombre":"Perplexity Comet","empresa":"Perplexity","descripcion":"Navegador con IA de Perplexity que entiende tus pestañas, responde con fuentes y automatiza tareas.","categorias":["productividad","investigacion"],"etiquetas":["navegador","agente","buscar","resumir"],"precio":"Gratis","web":"https://www.perplexity.ai/comet","nota":8.6},
+{"nombre":"Google AI Studio","empresa":"Google","descripcion":"Plataforma gratuita de Google para probar Gemini, conseguir claves de API y crear prototipos de apps.","categorias":["programacion"],"etiquetas":["api","gemini","prototipos","programar","gratis"],"precio":"Gratis","web":"https://aistudio.google.com","nota":9},
+{"nombre":"Google Stitch","empresa":"Google","descripcion":"Diseña pantallas de apps y webs a partir de texto o bocetos y genera su código; sucesora de Galileo AI.","categorias":["diseno"],"etiquetas":["interfaces","ui","figma","prototipos"],"precio":"Gratis","web":"https://stitch.withgoogle.com","nota":8.6},
+{"nombre":"Napkin AI","empresa":"Napkin AI","descripcion":"Convierte textos en diagramas e infografías editables para presentaciones, informes y redes.","categorias":["diseno","productividad"],"etiquetas":["diagramas","infografias","presentaciones"],"precio":"Gratis / Premium","web":"https://www.napkin.ai","nota":8.6},
+{"nombre":"Nano Banana","empresa":"Google","descripcion":"Modelo de imágenes de Gemini para crear y editar fotos con instrucciones manteniendo la coherencia.","categorias":["imagenes"],"etiquetas":["imagenes","editar fotos","gemini","generar imagenes"],"precio":"Gratis / Google AI","web":"https://deepmind.google/models/gemini-image/","nota":9.1}
+);
+
+const nombresVistos = new Set();
+const websVistas = new Set();
+
+herramientas = herramientas.filter(herramienta => {
+    if(!herramienta) return false;
+    const nombre = String(herramienta.nombre || "").toLowerCase().trim();
+    const web = String(herramienta.web || "").toLowerCase().trim();
+    if(nombresVistos.has(nombre) || (web && websVistas.has(web))) return false;
+    nombresVistos.add(nombre);
+    if(web) websVistas.add(web);
+    return true;
+});

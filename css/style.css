@@ -70,11 +70,9 @@ body{
 
 header{
 
-    position:sticky;
+    position:static;
 
-    top:0;
-
-    z-index:100;
+    z-index:auto;
 
     background:rgba(15,23,42,.92);
 
@@ -94,6 +92,33 @@ header .contenedor{
     align-items:center;
 
     padding:20px 0;
+
+}
+
+
+.nav-principal{
+
+    display:flex;
+    align-items:center;
+    gap:16px;
+
+}
+
+.nav-principal a{
+
+    color:var(--texto);
+    text-decoration:none;
+    font-weight:600;
+    padding:10px 14px;
+    border-radius:10px;
+    transition:var(--transicion);
+
+}
+
+.nav-principal a:hover{
+
+    background:var(--fondo2);
+    color:white;
 
 }
 
@@ -933,3 +958,228 @@ body.light .tarjeta{
     border:1px solid #e2e8f0;
 
 }
+
+.tarjeta .botonFicha{background:transparent;color:#c7d2fe;border:1px solid rgba(165,180,252,.6);margin-top:auto}
+.tarjeta .botonFicha:hover{background:rgba(79,70,229,.22);color:white}
+.tarjeta .botonVisitar{margin-top:0}
+
+/* ===================================
+   BLOG
+=================================== */
+
+.blog-container{
+
+    width:min(1200px,90%);
+    margin:0 auto 90px;
+
+}
+
+.blog-hero{
+
+    margin:50px 0 65px;
+    padding:clamp(40px,7vw,78px);
+    border:1px solid rgba(165,180,252,.22);
+    border-radius:24px;
+    background:linear-gradient(135deg,#312e81,#1e1b4b 55%,#0f172a);
+    box-shadow:var(--sombra);
+
+}
+
+.blog-eyebrow{
+
+    margin-bottom:12px;
+    color:#c7d2fe;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    font-size:.8rem;
+
+}
+
+.blog-hero h1{
+
+    max-width:760px;
+    margin-bottom:18px;
+    font-size:clamp(2.2rem,5vw,3.7rem);
+    line-height:1.12;
+
+}
+
+.blog-hero > p:last-child{
+
+    max-width:720px;
+    color:#dbeafe;
+    font-size:1.1rem;
+
+}
+
+.blog-grid{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:22px;
+    margin-top:25px;
+
+}
+
+.blog-card{
+
+    display:flex;
+    flex-direction:column;
+    min-height:250px;
+    padding:28px;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:18px;
+    background:var(--fondo2);
+    box-shadow:var(--sombra);
+
+}
+
+.blog-card__tag{
+
+    margin-bottom:12px;
+    color:#a5b4fc;
+    font-weight:700;
+    font-size:.85rem;
+
+}
+
+.blog-card h2{
+
+    margin-bottom:12px;
+    font-size:1.35rem;
+
+}
+
+.blog-card > p:not(.blog-card__tag){ color:var(--texto2); }
+
+.blog-card a{
+
+    margin-top:auto;
+    padding-top:22px;
+    color:#c7d2fe;
+    font-weight:700;
+    text-decoration:none;
+
+}
+
+.blog-card a:hover{ color:white; }
+
+/* ===================================
+   CONTENIDO SEO DE LA PORTADA
+=================================== */
+
+.main-page-seo{
+
+    margin:85px 0 20px;
+    padding:42px;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:22px;
+    background:var(--fondo2);
+    box-shadow:var(--sombra);
+
+}
+
+.main-page-seo > p:not(.seo-eyebrow){
+
+    max-width:900px;
+    color:var(--texto2);
+    line-height:1.85;
+
+}
+
+.main-page-seo h3{
+
+    margin:38px 0 12px;
+    color:white;
+    font-size:1.35rem;
+
+}
+
+.seo-eyebrow{
+
+    margin-bottom:10px;
+    color:#a5b4fc;
+    font-size:.82rem;
+    font-weight:700;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+
+}
+
+.seo-link-grid{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+    gap:12px;
+    margin:30px 0;
+
+}
+
+.seo-link-grid a{
+
+    padding:14px 16px;
+    border:1px solid rgba(129,140,248,.28);
+    border-radius:12px;
+    background:rgba(79,70,229,.12);
+    color:#c7d2fe;
+    font-weight:600;
+    text-decoration:none;
+    transition:var(--transicion);
+
+}
+
+.seo-link-grid a:hover{
+
+    background:var(--principal);
+    color:white;
+    transform:translateY(-2px);
+
+}
+
+@media (max-width:600px){
+
+    .main-page-seo{ padding:26px 22px; }
+
+}
+
+.legal-page{
+    max-width:860px;
+    margin:48px auto;
+    padding:36px;
+    background:#111827;
+    border:1px solid rgba(148,163,184,.22);
+    border-radius:18px;
+    line-height:1.7;
+}
+
+.legal-page h1{ margin-top:0; }
+.legal-page h2{ margin-top:32px; font-size:1.35rem; }
+.legal-page a, footer .legal-links a{ color:#c7d2fe; }
+.legal-links{ display:block; margin-top:10px; font-size:.9rem; }
+
+/* Consentimiento y política de cookies */
+.legal-page ul{ padding-left:20px; line-height:1.7; }
+.tabla-cookies{ overflow-x:auto; margin:16px 0; }
+.tabla-cookies table{ width:100%; border-collapse:collapse; font-size:.92rem; }
+.tabla-cookies th, .tabla-cookies td{ border:1px solid rgba(199,210,254,.25); padding:8px 10px; text-align:left; vertical-align:top; }
+.tabla-cookies th{ background:rgba(99,102,241,.18); }
+.boton-cookies{ display:inline-block; padding:10px 16px; border-radius:10px; background:#6366f1; color:#fff !important; text-decoration:none; font-weight:600; }
+footer .js-gestionar-cookies{ cursor:pointer; }
+.legal-page-estilo .tool-content a{ color:#99f6e4; }
+.legal-page-estilo .tool-content ul{ padding-left:20px; line-height:1.7; }
+.legal-page-estilo .tabla-cookies th, .legal-page-estilo .tabla-cookies td{ border-color:rgba(148,163,184,.25); }
+.legal-page-estilo .tabla-cookies th{ background:rgba(13,148,136,.18); }
+.legal-page-estilo .boton-cookies{ background:#0f766e; }
+.legal-page-estilo .tool-content .boton-cookies{ color:#fff; }
+.legal-page-estilo .tool-content article:has(.tabla-cookies){ grid-column:1 / -1; }
+.aviso-estado{margin:18px 0;padding:16px 20px;border:1px solid rgba(251,191,36,.45);border-radius:14px;background:rgba(120,53,15,.35);color:#fde68a;line-height:1.65}.aviso-estado p{margin:4px 0}.aviso-estado a{color:#fff;font-weight:700}
+.btnVerMas{grid-column:1 / -1;justify-self:center;margin:12px auto 0;padding:14px 26px;border:0;border-radius:999px;background:#4f46e5;color:#fff;font:inherit;font-weight:800;cursor:pointer}.btnVerMas:hover{background:#6366f1}
+
+/* Datos clave y precios de las fichas (diciembre 2026) */
+.tool-facts > *{ grid-column:1 / -1; }
+.tool-facts dl{ display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px; margin:14px 0; }
+.tool-facts dl div{ background:rgb(30,41,59); border:1px solid rgba(255,255,255,.08); border-radius:14px; padding:12px 14px; }
+.tool-facts dt{ font-size:.78rem; font-weight:700; letter-spacing:.05em; text-transform:uppercase; color:rgb(204,251,241); }
+.tool-facts dd{ margin:4px 0 0; color:#e2e8f0; line-height:1.5; }
+.tool-answer__grid ul{ margin:8px 0 0; padding-left:18px; line-height:1.6; }
