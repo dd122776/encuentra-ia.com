@@ -1183,3 +1183,21 @@ footer .js-gestionar-cookies{ cursor:pointer; }
 .tool-facts dt{ font-size:.78rem; font-weight:700; letter-spacing:.05em; text-transform:uppercase; color:rgb(204,251,241); }
 .tool-facts dd{ margin:4px 0 0; color:#e2e8f0; line-height:1.5; }
 .tool-answer__grid ul{ margin:8px 0 0; padding-left:18px; line-height:1.6; }
+/* ===================================
+   MEJORAS SEO / MÓVIL (dic. 2026)
+=================================== */
+
+.logo{ text-decoration:none; }
+
+@media (max-width:768px){
+    header .contenedor{ gap:12px; padding:14px 0; }
+    .nav-principal{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:2px;
+        width:100%;
+        max-width:100%;
+    }
+    .nav-principal a{ padding:6px 8px; font-size:.9rem; }
+    #btnTema{ width:40px; height:40px; font-size:1rem; }
+}

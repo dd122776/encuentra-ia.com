@@ -156,3 +156,36 @@ function conectarEventos() {
     });
 
 }
+
+// ================================
+// TEMA CLARO / OSCURO
+// ================================
+
+(function iniciarTema(){
+
+    const boton = document.getElementById("btnTema");
+
+    if(!boton) return;
+
+    const aplicar = (claro) => {
+
+        document.body.classList.toggle("light", claro);
+        boton.textContent = claro ? "☀️" : "🌙";
+        boton.setAttribute("aria-pressed", String(claro));
+
+    };
+
+    let guardado = null;
+    try { guardado = localStorage.getItem("tema"); } catch(e) {}
+
+    aplicar(guardado === "claro");
+
+    boton.addEventListener("click", () => {
+
+        const claro = !document.body.classList.contains("light");
+        aplicar(claro);
+        try { localStorage.setItem("tema", claro ? "claro" : "oscuro"); } catch(e) {}
+
+    });
+
+})();
